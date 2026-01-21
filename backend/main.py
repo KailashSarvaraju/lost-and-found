@@ -88,8 +88,3 @@ async def delete_item(item_id: str):
     save_db(db)
     return {"status": "success"}
 
-# --- 4. START COMMAND (Must be at the very bottom) ---
-if __name__ == "__main__":
-    import uvicorn
-    print("LOG: API is starting up...")
-    uvicorn.run(app, host="0.0.0.0", port=8000)
