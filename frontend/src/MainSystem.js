@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 
 // Automatically detect the server IP
-const API_BASE = `https://reclaim-vo5u.onrender.com`;
+const API_BASE = `https://lost-and-found-6p2i.onrender.com`;
 
 const styles = {
     bgWrapper: {
